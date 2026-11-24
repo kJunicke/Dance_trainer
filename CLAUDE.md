@@ -2,9 +2,11 @@ DanceTrainer is a mobile-first PWA for planning and practising dance: Kanban boa
 
 **Mobile first:** build and test at the smallest viewport, with touch and gestures in focus.
 
+## Git
+
 **Remote:** `https://github.com/kJunicke/Dance_trainer.git`, a public repo. A push to `main` builds the app and deploys it to GitHub Pages (`.github/workflows/deploy.yml`).
 
-**Checks** (what CI runs; there are no tests), in `Dance_trainer_vue/`:
+**Pre-merge gate** (what CI runs; there are no tests), in `Dance_trainer_vue/`:
 
 ```
 npm ci
